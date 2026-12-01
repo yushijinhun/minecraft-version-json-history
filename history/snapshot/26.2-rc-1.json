@@ -1,5 +1,5 @@
 {
-   "__url" : "https://piston-meta.mojang.com/v1/packages/90ddb280fc6643fc1b81ac91f0098ff9ba5f2377/26.2-rc-1.json",
+   "__url" : "https://piston-meta.mojang.com/v1/packages/65d245ff2ec16c66362fb6831c7a22486150fb4f/26.2-rc-1.json",
    "arguments" : {
       "default-user-jvm" : [
          {
@@ -220,10 +220,10 @@
    },
    "assetIndex" : {
       "id" : "32",
-      "sha1" : "fd302335cc6cce181fac89330fa3a7b8ea099953",
+      "sha1" : "c7a3ef4007b22013f4c011432f1fc6c8d4623ba9",
       "size" : 586566,
-      "totalSize" : 484662632,
-      "url" : "https://piston-meta.mojang.com/v1/packages/fd302335cc6cce181fac89330fa3a7b8ea099953/32.json"
+      "totalSize" : 484690485,
+      "url" : "https://piston-meta.mojang.com/v1/packages/c7a3ef4007b22013f4c011432f1fc6c8d4623ba9/32.json"
    },
    "assets" : "32",
    "complianceLevel" : 1,
