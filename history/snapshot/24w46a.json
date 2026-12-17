@@ -1,5 +1,5 @@
 {
-   "__url" : "https://piston-meta.mojang.com/v1/packages/2ff4854ad862afd467f8e3d49c95d6676b378110/24w46a.json",
+   "__url" : "https://piston-meta.mojang.com/v1/packages/93fde2057fc0b8d51aef3547bcb210adcc9d5706/24w46a.json",
    "arguments" : {
       "game" : [
          "--username",
@@ -160,10 +160,10 @@
    },
    "assetIndex" : {
       "id" : "19",
-      "sha1" : "6fedbab16d4e23661a43f34ca8f10ad2cdf53776",
+      "sha1" : "2be2fd2cc9666cf651d00d9625db36f9b4f68920",
       "size" : 464918,
-      "totalSize" : 425726734,
-      "url" : "https://piston-meta.mojang.com/v1/packages/6fedbab16d4e23661a43f34ca8f10ad2cdf53776/19.json"
+      "totalSize" : 425726562,
+      "url" : "https://piston-meta.mojang.com/v1/packages/2be2fd2cc9666cf651d00d9625db36f9b4f68920/19.json"
    },
    "assets" : "19",
    "complianceLevel" : 1,
